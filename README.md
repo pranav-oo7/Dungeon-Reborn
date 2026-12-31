@@ -63,8 +63,8 @@ Dungeon_Reborn/
 
 ## Requirements
 
-Python 3
-pytest (to execute tests).
+1. Python 3
+2. pytest (to execute tests).
 
 ## Installation and Execution
 
@@ -97,11 +97,11 @@ At present, there are 30 tests associated with Dungeon Reborn – these relate t
 
 ## Technologies
 
-Python
-Object-orientated programming
-Python Standard Library
-unittest and pytest
-Random (for modelling animal behaviour within the ecosystem).
+1. Python
+2. Object-orientated programming
+3. Python Standard Library
+4. unittest and pytest
+5. Random (for modelling animal behaviour within the ecosystem).
 
 ## Objective
 
